@@ -14,16 +14,16 @@ TEK2day (T2D) Holdings builds applications and produces content at the intersect
 ### Enterprise
 - **CEORater** — CEO performance data & analytics  
   https://www.ceorater.com/
-- **FinModel** — financial model automation  
-  https://finmodel.app/
+- **EDGAR Watcher (Web)** — Automated SEC filing retrieval
+  https://edgar.tek2dayholdings.com/  
 - **FinClaw** — AI Agent skills registry
   https://finclaw.dev/
+- **T2D Dash** — FinTech dashboard of TEK2day and 3rd party applications
+  https://dash.tek2dayholdings.com/  
 
 ### Consumer
 - **PromptGenius** — Chrome extension that helps you optimize your AI prompts  
   https://getpromptgenius.com/
-- **Forge Fitness** — exercise and nutrition app  
-  https://forgebodyfit.com/
 
 ### Content
 - **T2D Newsletter** — coverage of Technology where it intersects with the Capital Markets  
